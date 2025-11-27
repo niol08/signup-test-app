@@ -19,7 +19,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ennyyy.myapp"
     },
     "web": {
       "output": "static",
@@ -43,10 +44,8 @@
         "expo-font",
         {
           "fonts": [
-            "node_modules/@expo-google-fonts/pt-sans/PTSans_400Regular.ttf",
-            "node_modules/@expo-google-fonts/pt-sans/PTSans_700Bold.ttf",
-            "node_modules/@expo-google-fonts/pt-sans/PTSans_400Regular_Italic.ttf",
-            "node_modules/@expo-google-fonts/pt-sans/PTSans_700Bold_Italic.ttf"
+            "./assets/fonts/PTSans_400Regular.ttf",
+            "./assets/fonts/PTSans_700Bold.ttf"
           ]
         }
       ]
@@ -54,6 +53,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "54a20362-002f-4b7b-a619-ceab87e84bb9"
+      }
     }
   }
 }

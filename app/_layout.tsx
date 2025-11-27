@@ -1,10 +1,6 @@
 import { useEffect } from 'react';
 import { Stack, useRouter, useSegments } from 'expo-router';
-import {
-  useFonts,
-  PTSans_400Regular,
-  PTSans_700Bold,
-} from '@expo-google-fonts/pt-sans';
+import { useFonts } from '@expo-google-fonts/pt-sans';
 import * as SplashScreen from 'expo-splash-screen';
 import * as NavigationBar from 'expo-navigation-bar';
 import { supabase } from '@/services/supabase';
@@ -17,8 +13,8 @@ export default function RootLayout() {
   const router = useRouter();
 
   const [fontsLoaded, fontError] = useFonts({
-    PTSans_400Regular,
-    PTSans_700Bold,
+    PTSans_400Regular: require('../assets/fonts/PTSans_400Regular.ttf'),
+    PTSans_700Bold: require('../assets/fonts/PTSans_700Bold.ttf'),
   });
 
   useEffect(() => {
