@@ -56,13 +56,14 @@ export default function SignupScreen() {
   return (
     <KeyboardAvoidingView
       style={styles.container}
-      // behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+      behavior={Platform.OS === 'ios' ? 'padding' : undefined}
       keyboardVerticalOffset={Platform.OS === 'ios' ? 0 : 20}
     >
       <ScrollView
         contentContainerStyle={styles.scrollContent}
         keyboardShouldPersistTaps='handled'
         showsVerticalScrollIndicator={false}
+        bounces={true}
       >
         <TouchableOpacity
           style={styles.backButton}
@@ -125,12 +126,15 @@ const styles = StyleSheet.create({
   },
   scrollContent: {
     flexGrow: 1,
-    justifyContent: 'center',
+    // justifyContent: 'center',
     padding: 20,
   },
   formContainer: {
     flex: 1,
-    justifyContent: 'center',
+    width: '100%',
+    paddingTop: 100,
+    paddingBottom: 200,
+    // justifyContent: 'center',
   },
   backButton: {
     position: 'absolute',
@@ -166,6 +170,7 @@ const styles = StyleSheet.create({
   error: {
     color: 'red',
     marginBottom: 10,
+    marginTop: -5,
     fontFamily: 'PTSans_400Regular',
   },
 });

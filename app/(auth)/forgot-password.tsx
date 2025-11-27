@@ -99,6 +99,8 @@ const styles = StyleSheet.create({
   formContainer: {
     flex: 1,
     justifyContent: 'center',
+    paddingTop: 100,
+    paddingBottom: 250,
   },
   backButton: {
     position: 'absolute',

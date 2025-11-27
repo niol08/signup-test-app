@@ -128,7 +128,9 @@ const styles = StyleSheet.create({
   },
   formContainer: {
     flex: 1,
-    justifyContent: 'center',
+    // justifyContent: 'center',
+    paddingTop: 100,
+    paddingBottom: 200,
   },
   title: {
     fontSize: 32,
@@ -171,7 +173,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginTop: 5,
+    marginTop: -5,
     marginBottom: 15,
   },
   rememberMeContainer: {
@@ -181,6 +183,8 @@ const styles = StyleSheet.create({
   checkbox: {
     marginRight: 8,
     borderRadius: 4,
+    width: 18,
+    height: 18,
   },
   rememberMeText: {
     fontFamily: 'PTSans_400Regular',
@@ -196,5 +200,7 @@ const styles = StyleSheet.create({
     color: 'red',
     marginBottom: 10,
     fontFamily: 'PTSans_400Regular',
+    fontSize: 12,
+    marginTop: -10,
   },
 });
