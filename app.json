@@ -38,6 +38,17 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "node_modules/@expo-google-fonts/pt-sans/PTSans_400Regular.ttf",
+            "node_modules/@expo-google-fonts/pt-sans/PTSans_700Bold.ttf",
+            "node_modules/@expo-google-fonts/pt-sans/PTSans_400Regular_Italic.ttf",
+            "node_modules/@expo-google-fonts/pt-sans/PTSans_700Bold_Italic.ttf"
+          ]
+        }
       ]
     ],
     "experiments": {
